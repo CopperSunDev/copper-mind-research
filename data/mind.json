@@ -1,0 +1,217 @@
+{
+  "productName": "MIND Diet Companion",
+  "indexName": "MIND Diet Research",
+  "liveUrl": "https://coppersuncompanion.com/mind/research",
+  "appUrl": "https://coppersuncompanion.com/mind",
+  "lastVerified": "November 2026",
+  "healthDomain": true,
+  "generated": "derived from canonical config; do not hand-edit",
+  "topics": [
+    {
+      "slug": "what-defines-the-mind-diet",
+      "title": "What Defines the MIND Diet",
+      "question": "How do researchers define and score the MIND diet, and what foods make up the pattern?",
+      "sources": [
+        {
+          "title": "MIND Diet Associated With Reduced Incidence of Alzheimer's Disease",
+          "type": "paper",
+          "source": "Morris MC, et al. — Alzheimer's & Dementia, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25681666/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how the MIND diet is defined and scored. The 2015 paper that introduced the pattern built a 15-component score — 10 brain-healthy groups (green leafy vegetables, other vegetables, berries, nuts, beans, whole grains, fish, poultry, olive oil, and wine) and 5 to limit (red meat, butter and margarine, cheese, pastries and sweets, and fried or fast food) — and in a prospective cohort of 923 older adults reported a hazard ratio of 0.47 (95% CI 0.26 to 0.76) for incident Alzheimer's disease in the highest versus lowest score tertile. The finding is an observational association from a single community cohort, not a demonstration of cause.",
+          "examines": "the definition of the 15-component MIND diet score and its association with incident Alzheimer's disease.",
+          "whyIncluded": "the origin paper that defines the MIND diet pattern and its scoring."
+        },
+        {
+          "title": "Validation of a MIND Diet Screener in Older Adults",
+          "type": "paper",
+          "source": "Dempsey DA, et al. — Alzheimer's & Dementia, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41065051/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how MIND adherence is measured in practice. The 2025 study validated a brief 15-item MIND diet screener against a full food-frequency questionnaire in 92 older adults, reporting a correlation of r = 0.71 and a weighted kappa of 0.67, with 63% of people classified into the same category and 1% grossly misclassified. It is a measurement-validation study in a small sample, not a test of any health outcome.",
+          "examines": "the accuracy of a short 15-item MIND diet screener against a full food-frequency questionnaire.",
+          "whyIncluded": "the instrument researchers use to score MIND adherence quickly."
+        },
+        {
+          "title": "The MIND Diet and Cognitive Health: A Systematic Review",
+          "type": "paper",
+          "source": "Tse JHW, et al. — The Journal of Nutrition, Health & Aging, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40644764/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how the MIND diet has been studied overall. The 2025 systematic review of 39 articles from 14 countries found positive associations with global cognition in 14 of 19 studies and protection against dementia or Alzheimer's in 10 of 11, while stating that randomized-trial results remain mixed and that scoring methods vary across studies. It summarizes a body of mostly observational work and does not itself establish cause.",
+          "examines": "the overall pattern of findings across 39 MIND diet studies, observational and randomized.",
+          "whyIncluded": "a recent synthesis of the MIND diet literature that also flags its limits."
+        }
+      ]
+    },
+    {
+      "slug": "mind-diet-trials",
+      "title": "The MIND Diet Trials",
+      "question": "What have randomized controlled trials found when they tested the MIND diet?",
+      "sources": [
+        {
+          "title": "Trial of the MIND Diet for Prevention of Cognitive Decline",
+          "type": "paper",
+          "source": "Barnes LL, et al. — New England Journal of Medicine, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37466280/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers a randomized controlled trial that tested the MIND diet for preventing cognitive decline in older adults. In a 3-year trial of 604 older adults, the MIND diet and a control diet, each with mild caloric restriction, both improved global cognition, with a between-group difference of 0.035 standardized units (95% CI -0.022 to 0.092; P = 0.23) and no difference on brain MRI measures. The primary result was null — the MIND diet did not significantly outperform the control — and because both arms underwent caloric restriction, the comparison was with another calorie-reduced diet rather than an untreated group.",
+          "examines": "whether the MIND diet outperforms a control diet for cognition in a randomized trial.",
+          "whyIncluded": "the randomized trial of the MIND diet, with a null primary result."
+        },
+        {
+          "title": "MIND Trial Cognition Across Alzheimer's Biomarker Levels",
+          "type": "paper",
+          "source": "Dhana K, et al. — Journal of Alzheimer's Disease, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42033408/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers for whom, if anyone, the MIND trial moved cognition. This secondary analysis of the randomized trial (602 adults), whose parent trial found no overall cognitive benefit, reported that participants with higher baseline blood markers of Alzheimer's pathology showed more cognitive improvement on the MIND diet than on control (for the Aβ40 marker, β = 0.027, 95% CI 0.006 to 0.048; for p-tau181, β = 0.023, 95% CI 0.002 to 0.043). Subgroup findings drawn from a trial without an overall effect are exploratory and need their own confirmation.",
+          "examines": "whether baseline Alzheimer's blood biomarkers changed the MIND trial's cognitive effect.",
+          "whyIncluded": "a secondary analysis identifying a subgroup within the null trial."
+        },
+        {
+          "title": "Weight Loss Dominated the Microbiome Response in the MIND Trial",
+          "type": "paper",
+          "source": "Voigt RM, et al. — Alzheimer's & Dementia: TRCI, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41958469/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers what actually changed during the MIND trial. In a substudy of 213 trial participants, caloric restriction, weight loss, and metabolic improvement — rather than the MIND diet itself — were the dominant drivers of gut-microbiome and metabolic-pathway change, and the diet-specific signal did not persist after statistical adjustment. It describes a mechanism within one trial, not a health outcome.",
+          "examines": "whether the MIND diet or the accompanying weight loss drove microbiome changes in the trial.",
+          "whyIncluded": "a trial substudy separating the diet's effect from weight loss."
+        },
+        {
+          "title": "MIND Diet Feasibility Trial in Multiple Sclerosis",
+          "type": "paper",
+          "source": "Martell SG, et al. — Nutrition Research, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42314522/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers the MIND diet tested outside dementia-prevention samples. In a 12-week feasibility trial of 40 people with multiple sclerosis (31 completed), the MIND group raised its MIND score (a change of 3.97 points, P < .01) but there was no significant between-group difference in cognition. It is a small, short feasibility study designed to test whether the diet is practical, not whether it changes cognition.",
+          "examines": "whether a MIND diet intervention is feasible and affects cognition in multiple sclerosis.",
+          "whyIncluded": "a MIND diet trial in a different patient population, with no between-group cognitive difference."
+        },
+        {
+          "title": "MIND Diet and Cognition in Metabolic Syndrome",
+          "type": "paper",
+          "source": "Gholami Z, et al. — BMC Neurology, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42046021/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers the MIND diet in adults with metabolic syndrome, a cardiometabolic-risk group. In a randomized trial of 56 adults with metabolic syndrome, the MIND group was more likely than the control group to improve on total cognitive function (about 1.5 to 1.6 times) and on attention (about 2.0 times) after adjustment. The sample is small and single-center, so the result needs replication in larger trials.",
+          "examines": "the MIND diet's effect on cognitive test scores in adults with metabolic syndrome.",
+          "whyIncluded": "a small randomized trial in metabolic syndrome with a positive cognitive result."
+        }
+      ]
+    },
+    {
+      "slug": "mind-diet-and-cognition-cohorts",
+      "title": "The MIND Diet and Cognition: Cohort Studies",
+      "question": "What do observational cohort studies report about MIND diet adherence and cognition?",
+      "sources": [
+        {
+          "title": "MIND Diet Slows Cognitive Decline With Aging",
+          "type": "paper",
+          "source": "Morris MC, et al. — Alzheimer's & Dementia, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26086182/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers MIND adherence and the rate of cognitive change. In 960 older adults in the Memory and Aging Project, a higher MIND score was associated with slower global cognitive decline (β = 0.0092, P < .0001), a difference between the top and bottom score tertiles the authors equate to being about 7.5 years younger in cognitive age. It is an observational cohort with self-reported diet, so it shows association, not cause.",
+          "examines": "the association between MIND diet score and the rate of global cognitive decline.",
+          "whyIncluded": "the foundational cohort linking MIND adherence to slower cognitive decline."
+        },
+        {
+          "title": "Adherence to MIND Diet, Genetic Susceptibility, and Incident Dementia in Three US Cohorts",
+          "type": "paper",
+          "source": "Vu THT, et al. — Nutrients, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35807939/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers whether the MIND-dementia link holds across different populations. Across three US cohorts totaling 8,482 adults, higher MIND adherence was associated with lower dementia risk in the Memory and Aging Project and the Women's Health Initiative Memory Study, but there was no association in the Chicago Health and Aging Project. The association reached significance in two of the three cohorts and not in the third, all observational.",
+          "examines": "whether MIND adherence predicts dementia across three different US cohorts.",
+          "whyIncluded": "a multi-cohort study where the MIND-dementia association appeared in two of three cohorts."
+        },
+        {
+          "title": "MIND Diet and Cognitive Function: Meta-Analysis of Cohorts",
+          "type": "paper",
+          "source": "Huang L, et al. — The American Journal of Clinical Nutrition, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37105521/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers the pooled cohort evidence for the MIND diet and cognition. Combining 8 cohort studies of 26,103 participants, each 1-standard-deviation-higher MIND score was associated with a higher global cognition score (0.042, 95% CI 0.020 to 0.065) but not with a significantly slower rate of annual cognitive decline (0.010, 95% CI -0.001 to 0.021, which crosses zero). The pooled data link MIND to cognitive level more than to the speed of decline, and remain observational.",
+          "examines": "the pooled association of MIND score with cognitive level and with rate of decline.",
+          "whyIncluded": "a cohort meta-analysis separating cognitive level from rate of decline."
+        },
+        {
+          "title": "MIND Diet and Risk of Dementia Across Cohorts",
+          "type": "paper",
+          "source": "Chen H, et al. — JAMA Psychiatry, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37133875/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers the MIND-dementia association at large scale. Across three prospective cohorts of 18,136 adults with 775 dementia cases, each 3-point-higher MIND score was associated with a hazard ratio of 0.83 (95% CI 0.72 to 0.95) for dementia, and an accompanying meta-analysis of 11 cohorts (224,049 participants, 5,279 cases) gave the same pooled hazard ratio of 0.83 (95% CI 0.76 to 0.90). The estimates are consistent but observational, and cannot establish that the diet caused the lower risk.",
+          "examines": "the association between MIND score and incident dementia across many cohorts.",
+          "whyIncluded": "a large, recent cohort study and meta-analysis of MIND adherence and dementia risk."
+        }
+      ]
+    },
+    {
+      "slug": "leafy-greens-and-brain-aging",
+      "title": "Leafy Greens and Brain Aging",
+      "question": "What does the research report about green leafy vegetables and cognitive aging?",
+      "sources": [
+        {
+          "title": "Green Leafy Vegetables and Cognitive Decline",
+          "type": "paper",
+          "source": "Morris MC, et al. — Neurology, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29263222/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers green leafy vegetables, a food group the MIND diet emphasizes. In 960 older adults followed about 4.7 years, those in the highest green-leafy-vegetable quintile (a median of 1.3 servings a day, versus near zero in the lowest) declined more slowly on global cognition (β = 0.05 standardized units, P = 0.0001), a difference the authors equate to being 11 years younger in age. It is an observational cohort with self-reported intake, so it shows association, not cause.",
+          "examines": "the association between green leafy vegetable intake and the rate of cognitive decline.",
+          "whyIncluded": "the cohort that isolated green leafy vegetables within the broader diet."
+        },
+        {
+          "title": "Vegetable and Fruit Intake and Dementia Risk",
+          "type": "paper",
+          "source": "Huang L, et al. — The American Journal of Clinical Nutrition, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42364910/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how leafy greens relate to dementia at scale. Across three prospective cohorts of 18,339 adults, each additional daily serving of green leafy vegetables was associated with a pooled hazard ratio of 0.82 (95% CI 0.70 to 0.96) for dementia. The estimate pools observational cohorts with self-reported diet, so it describes an association rather than a cause.",
+          "examines": "the pooled association between green leafy vegetable servings and dementia risk.",
+          "whyIncluded": "a recent multi-cohort estimate for leafy greens specifically."
+        },
+        {
+          "title": "Leafy-Green Carotenoids and Cognition by APOE Genotype",
+          "type": "paper",
+          "source": "Liu X, et al. — The American Journal of Clinical Nutrition, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40876538/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers whether the leafy-green nutrients help everyone equally. Among 442 MIND-trial participants, higher blood levels of carotenoids — including the lutein and zeaxanthin concentrated in leafy greens — were associated with better global cognition mainly in the 134 carriers of the APOE ε4 gene variant (β = 0.17 standardized units, 95% CI 0.06 to 0.28, P = 0.009), while associations in non-carriers were weaker or not significant. The benefit appears conditional on genotype, and this is a secondary analysis.",
+          "examines": "whether leafy-green carotenoids relate to cognition differently by APOE genotype.",
+          "whyIncluded": "a genotype-stratified analysis where the carotenoid-cognition link concentrated in one subgroup."
+        },
+        {
+          "title": "Brain Vitamin K, Cognition, and Neuropathology",
+          "type": "paper",
+          "source": "Booth SL, et al. — Alzheimer's & Dementia: TRCI, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35475263/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers a vitamin K form measured directly in the brain. In brain tissue from 325 deceased participants, higher concentrations of menaquinone-4 — the main form of vitamin K in the brain, which the body converts from the vitamin K1 that leafy greens supply — were associated with 17% to 20% lower odds of dementia or mild cognitive impairment and 14% to 16% lower odds of advanced Alzheimer's-type pathology (Braak stage IV or higher). It is a cross-sectional autopsy analysis, so it cannot establish timing or cause.",
+          "examines": "the association between brain vitamin K concentration and dementia and neuropathology at autopsy.",
+          "whyIncluded": "an autopsy study measuring a vitamin K form directly in brain tissue."
+        }
+      ]
+    },
+    {
+      "slug": "mind-vs-mediterranean-and-dash",
+      "title": "MIND vs. Mediterranean and DASH",
+      "question": "How does the MIND diet compare with the Mediterranean and DASH diets it was built from?",
+      "sources": [
+        {
+          "title": "Neuroprotective Diets and Cognition (Health and Retirement Study)",
+          "type": "paper",
+          "source": "McEvoy CT, et al. — Journal of the American Geriatrics Society, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28440854/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers the MIND and Mediterranean diets measured side by side. In a cross-sectional study of 5,907 older US adults, higher adherence to either the Mediterranean or the MIND diet was independently associated with better cognitive function in a dose-response pattern, with the highest Mediterranean scores linked to lower odds of poor cognition (odds ratio 0.65, P < .001). Because it measures diet and cognition at a single point in time, it cannot show which came first.",
+          "examines": "how Mediterranean and MIND diet adherence relate to cognition in the same cohort.",
+          "whyIncluded": "a study scoring the Mediterranean and MIND patterns together against cognition."
+        },
+        {
+          "title": "Mediterranean, DASH, and MIND Diets and Cognition: Pooled Analysis",
+          "type": "paper",
+          "source": "Soldevila-Domenech N, et al. — The Journal of Nutrition, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42373047/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers all three diets in one pooled analysis. Using individual data from 17,368 participants across 8 cohorts, higher Mediterranean and DASH adherence was linked to better cognition when measured at a single time point, while over time only the MIND diet (in three US cohorts) was associated with more favorable executive-function trajectories; the authors described all of these associations as modest. The longitudinal evidence was limited, so the comparison does not settle which pattern is better.",
+          "examines": "Mediterranean, DASH, and MIND diets compared for cognition across 8 cohorts.",
+          "whyIncluded": "a pooled individual-data analysis scoring all three patterns together."
+        },
+        {
+          "title": "Mediterranean, DASH, and MIND Diets and Cognitive Decline: A Review",
+          "type": "paper",
+          "source": "van den Brink AC, et al. — Advances in Nutrition, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31209456/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how the three related diets compare in the literature. The 2019 review of 56 studies reported that higher adherence to the Mediterranean, DASH, or MIND diets was each associated with less cognitive decline and lower Alzheimer's risk, with the largest associations seen for the MIND diet — but it noted that the MIND diet also had the smallest evidence base at the time, with only 1 cross-sectional and 3 longitudinal studies. Larger associations drawn from a smaller literature warrant caution.",
+          "examines": "how the Mediterranean, DASH, and MIND diets compare across 56 studies of cognition.",
+          "whyIncluded": "the side-by-side review of all three dietary patterns."
+        }
+      ]
+    }
+  ]
+}
