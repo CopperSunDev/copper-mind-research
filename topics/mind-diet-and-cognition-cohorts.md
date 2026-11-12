@@ -8,7 +8,7 @@ MIND Diet Companion gathers the cohort studies here — the observational resear
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/mind/research/mind-diet-and-cognition-cohorts)
 
-## Sources (4)
+## Sources (5)
 
 ### 📄 MIND Diet Slows Cognitive Decline With Aging
 *Morris MC, et al. — Alzheimer's & Dementia, 2015* · [pubmed / 26086182](https://pubmed.ncbi.nlm.nih.gov/26086182/)
@@ -47,4 +47,14 @@ MIND Diet Companion research surfaced this report because it covers the MIND-dem
 
 - **What it examines:** the association between MIND score and incident dementia across many cohorts.
 - **Why it's in the MIND Diet Companion research index:** a large, recent cohort study and meta-analysis of MIND adherence and dementia risk.
+
+---
+
+### 📄 Four Dietary Indices and Dementia Risk (UK Biobank Cohort)
+*Carrasco-Marín F, et al. — Diabetes, Obesity and Metabolism, 2025* · [pubmed / 40667707](https://pubmed.ncbi.nlm.nih.gov/40667707/)
+
+MIND Diet Companion research surfaced this report because it covers how MIND adherence compares with other diet scores for dementia risk in a large cohort. In 121,521 UK Biobank adults followed a median of 10.9 years with 621 dementia cases, the highest versus lowest adherence quartile was associated with a lower all-cause dementia risk for the Mediterranean score (hazard ratio 0.53, 95% CI 0.45 to 0.63), the MIND score (hazard ratio 0.61, 95% CI 0.48 to 0.78), and the Recommended Food Score (0.66), while a Healthy Diet Indicator showed no association. The Mediterranean diet showed the strongest association, the study is observational with self-reported diet, and the number of dementia cases was small relative to the size of the cohort.
+
+- **What it examines:** a UK Biobank cohort comparing MIND, Mediterranean, and two other diet scores against incident dementia.
+- **Why it's in the MIND Diet Companion research index:** a large cohort comparing MIND adherence with other diet scores for dementia risk, where the Mediterranean score was strongest.
 

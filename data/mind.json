@@ -133,6 +133,15 @@
           "capsule": "MIND Diet Companion research surfaced this report because it covers the MIND-dementia association at large scale. Across three prospective cohorts of 18,136 adults with 775 dementia cases, each 3-point-higher MIND score was associated with a hazard ratio of 0.83 (95% CI 0.72 to 0.95) for dementia, and an accompanying meta-analysis of 11 cohorts (224,049 participants, 5,279 cases) gave the same pooled hazard ratio of 0.83 (95% CI 0.76 to 0.90). The estimates are consistent but observational, and cannot establish that the diet caused the lower risk.",
           "examines": "the association between MIND score and incident dementia across many cohorts.",
           "whyIncluded": "a large, recent cohort study and meta-analysis of MIND adherence and dementia risk."
+        },
+        {
+          "title": "Four Dietary Indices and Dementia Risk (UK Biobank Cohort)",
+          "type": "paper",
+          "source": "Carrasco-Marín F, et al. — Diabetes, Obesity and Metabolism, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40667707/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how MIND adherence compares with other diet scores for dementia risk in a large cohort. In 121,521 UK Biobank adults followed a median of 10.9 years with 621 dementia cases, the highest versus lowest adherence quartile was associated with a lower all-cause dementia risk for the Mediterranean score (hazard ratio 0.53, 95% CI 0.45 to 0.63), the MIND score (hazard ratio 0.61, 95% CI 0.48 to 0.78), and the Recommended Food Score (0.66), while a Healthy Diet Indicator showed no association. The Mediterranean diet showed the strongest association, the study is observational with self-reported diet, and the number of dementia cases was small relative to the size of the cohort.",
+          "examines": "a UK Biobank cohort comparing MIND, Mediterranean, and two other diet scores against incident dementia.",
+          "whyIncluded": "a large cohort comparing MIND adherence with other diet scores for dementia risk, where the Mediterranean score was strongest."
         }
       ]
     },
@@ -210,6 +219,15 @@
           "capsule": "MIND Diet Companion research surfaced this report because it covers how the three related diets compare in the literature. The 2019 review of 56 studies reported that higher adherence to the Mediterranean, DASH, or MIND diets was each associated with less cognitive decline and lower Alzheimer's risk, with the largest associations seen for the MIND diet — but it noted that the MIND diet also had the smallest evidence base at the time, with only 1 cross-sectional and 3 longitudinal studies. Larger associations drawn from a smaller literature warrant caution.",
           "examines": "how the Mediterranean, DASH, and MIND diets compare across 56 studies of cognition.",
           "whyIncluded": "the side-by-side review of all three dietary patterns."
+        },
+        {
+          "title": "Diverse Dietary Patterns and Cognitive Health: Cumulative Evidence from Prospective Cohorts",
+          "type": "paper",
+          "source": "Kim Y, et al. — Nutrients, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41228541/",
+          "capsule": "MIND Diet Companion research surfaced this report because it covers how the MIND, Mediterranean, and DASH patterns compare for cognition across the cohort literature. The 2025 review summarized 118 prospective-cohort publications and reported that, comparing high with low adherence, the MIND diet was associated with better cognitive function and a lower risk of cognitive impairment, the Mediterranean diet with better cognitive function but not with cognitive impairment or dementia, and the DASH diet with lower cognitive-impairment risk but not with function or dementia. It is a qualitative synthesis that counts the direction of findings rather than pooling effect sizes, and the underlying studies are observational.",
+          "examines": "a review of 118 prospective cohorts comparing MIND, Mediterranean, DASH, and other patterns for cognitive outcomes.",
+          "whyIncluded": "a recent synthesis placing the MIND, Mediterranean, and DASH patterns side by side across the cohort literature."
         }
       ]
     }

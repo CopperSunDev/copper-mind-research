@@ -8,7 +8,7 @@ MIND Diet Companion gathers the studies that place the MIND diet beside the Medi
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/mind/research/mind-vs-mediterranean-and-dash)
 
-## Sources (3)
+## Sources (4)
 
 ### 📄 Neuroprotective Diets and Cognition (Health and Retirement Study)
 *McEvoy CT, et al. — Journal of the American Geriatrics Society, 2017* · [pubmed / 28440854](https://pubmed.ncbi.nlm.nih.gov/28440854/)
@@ -37,4 +37,14 @@ MIND Diet Companion research surfaced this report because it covers how the thre
 
 - **What it examines:** how the Mediterranean, DASH, and MIND diets compare across 56 studies of cognition.
 - **Why it's in the MIND Diet Companion research index:** the side-by-side review of all three dietary patterns.
+
+---
+
+### 📄 Diverse Dietary Patterns and Cognitive Health: Cumulative Evidence from Prospective Cohorts
+*Kim Y, et al. — Nutrients, 2025* · [pubmed / 41228541](https://pubmed.ncbi.nlm.nih.gov/41228541/)
+
+MIND Diet Companion research surfaced this report because it covers how the MIND, Mediterranean, and DASH patterns compare for cognition across the cohort literature. The 2025 review summarized 118 prospective-cohort publications and reported that, comparing high with low adherence, the MIND diet was associated with better cognitive function and a lower risk of cognitive impairment, the Mediterranean diet with better cognitive function but not with cognitive impairment or dementia, and the DASH diet with lower cognitive-impairment risk but not with function or dementia. It is a qualitative synthesis that counts the direction of findings rather than pooling effect sizes, and the underlying studies are observational.
+
+- **What it examines:** a review of 118 prospective cohorts comparing MIND, Mediterranean, DASH, and other patterns for cognitive outcomes.
+- **Why it's in the MIND Diet Companion research index:** a recent synthesis placing the MIND, Mediterranean, and DASH patterns side by side across the cohort literature.
 

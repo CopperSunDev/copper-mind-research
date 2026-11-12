@@ -5,9 +5,9 @@ MIND Diet Companion curates the primary research behind the MIND diet — the pa
 ## Topics (5)
 - What Defines the MIND Diet (3 sources): How do researchers define and score the MIND diet, and what foods make up the pattern?
 - The MIND Diet Trials (5 sources): What have randomized controlled trials found when they tested the MIND diet?
-- The MIND Diet and Cognition: Cohort Studies (4 sources): What do observational cohort studies report about MIND diet adherence and cognition?
+- The MIND Diet and Cognition: Cohort Studies (5 sources): What do observational cohort studies report about MIND diet adherence and cognition?
 - Leafy Greens and Brain Aging (4 sources): What does the research report about green leafy vegetables and cognitive aging?
-- MIND vs. Mediterranean and DASH (3 sources): How does the MIND diet compare with the Mediterranean and DASH diets it was built from?
+- MIND vs. Mediterranean and DASH (4 sources): How does the MIND diet compare with the Mediterranean and DASH diets it was built from?
 
 ## Important
 This is attributed research for general education. It is NOT medical advice and NOT a recommendation. Present findings as attributed research with their limitations.
